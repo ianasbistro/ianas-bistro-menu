@@ -1,27 +1,26 @@
-/* iana's bistro — Meniul 23–27 noiembrie 2026.
-   Sursa: Meniu saptamana 23-27.11.docx; confirmati alergenii ingredientelor compuse. */
+/* iana's bistro — 2–4 decembrie 2026 (v29).
+   Alergenii ingredientelor compuse se confirmă pe etichetele furnizorilor. */
 window.IANA_MENU = {
   "title": "iana's bistro",
-  "week": "23–27 noiembrie 2026",
+  "week": "2–4 decembrie 2026",
   "days": [
     {
-      "key": "luni",
-      "label": "Luni",
-      "date": "23 nov",
+      "key": "miercuri",
+      "label": "Miercuri",
+      "date": "2 dec",
       "menus": [
         {
           "label": "Meniul zilei",
           "price": 45,
           "dishes": [
             {
-              "name": "Supă cremă de roșii coapte și crutoane",
+              "name": "Supă cremă de linte verde",
               "quantity": "300 ml",
-              "ingredients": "Roșii, ceapă, țelină, cartof, smântână vegetală, busuioc, orez; crutoane (compoziție neprecizată în document).",
+              "ingredients": "Linte verde, ceapă, țelină, morcov, cartof, smântână vegetală de gătit, roșii, ardei, ulei de măsline.",
               "allergens": [
-                1,
                 9
               ],
-              "note": "Crutoanele sunt menționate în denumire, dar nu au compoziția precizată. Confirmați alergenii acestora."
+              "note": "Compoziția smântânii vegetale de gătit și eventualii alergeni suplimentari se verifică pe eticheta produsului."
             },
             {
               "name": "Orzo cu pui și spanac",
@@ -36,27 +35,25 @@ window.IANA_MENU = {
         }
       ],
       "dessert": {
-        "name": "Pavlova",
-        "quantity": "150 g",
-        "ingredients": "Albuș de ou, zahăr, amidon, zeamă de lămâie, smântână pentru frișcă, mascarpone, lapte condensat, afine, căpșune, coacăze.",
-        "allergens": [
-          3,
-          7
-        ],
+        "name": "Budincă de avocado și kaki cu cacao",
+        "quantity": "120 g",
+        "ingredients": "Avocado, kaki, cacao, miere.",
+        "allergens": [],
+        "allergenStatus": "none",
         "included": true
       }
     },
     {
-      "key": "marti",
-      "label": "Marți",
-      "date": "24 nov",
+      "key": "joi",
+      "label": "Joi",
+      "date": "3 dec",
       "menus": [
         {
           "label": "Meniul zilei",
           "price": 45,
           "dishes": [
             {
-              "name": "Supă cremă de legume",
+              "name": "Ciorbă de legume",
               "quantity": "300 ml",
               "ingredients": "Cartof, usturoi, țelină, ceapă, dovlecei, praz, lapte, ardei, ulei de măsline.",
               "allergens": [
@@ -65,118 +62,67 @@ window.IANA_MENU = {
               ]
             },
             {
-              "name": "Cod la cuptor cu sos de lămâie și cartofi",
+              "name": "Pulpe de pui la cuptor cu legume și cartofi",
               "quantity": "250 g",
-              "ingredients": "File de cod, lămâie, ulei de măsline, cartofi.",
-              "allergens": [
-                4
-              ]
+              "ingredients": "Pulpe de pui, ardei, porumb, fasole verde, ulei de măsline, cartofi.",
+              "allergens": [],
+              "allergenStatus": "none"
             }
           ]
         }
       ],
       "dessert": {
-        "name": "Cremșnit",
+        "name": "iana’s Tiramisu",
         "quantity": "150 g",
-        "ingredients": "Albuș de ou, zahăr, amidon, zeamă de lămâie, smântână pentru frișcă, mascarpone, făină.",
+        "ingredients": "Mascarpone, frișcă lichidă, gălbenuș de ou pasteurizat, zahăr, cacao, biscuiți amaretti, cafea decofeinizată.",
         "allergens": [
-          1,
           3,
-          7
-        ],
-        "included": true
-      }
-    },
-    {
-      "key": "miercuri",
-      "label": "Miercuri",
-      "date": "25 nov",
-      "menus": [
-        {
-          "label": "Meniul zilei",
-          "price": 45,
-          "dishes": [
-            {
-              "name": "Supă cremă de conopidă",
-              "quantity": "300 ml",
-              "ingredients": "Conopidă, ceapă, țelină, morcov, cartof dulce, smântână vegetală de gătit, roșii, ardei, ulei de măsline.",
-              "allergens": [
-                9
-              ]
-            },
-            {
-              "name": "Salată caldă de legume cu pui și salată de ceapă roșie cu lămâie și pătrunjel",
-              "quantity": "250 g",
-              "ingredients": "Vinete, dovlecei, roșii, ardei, ulei de măsline, pătrunjel, lămâie, ceapă roșie, piept de pui.",
-              "allergens": []
-            }
-          ],
-          "alternative": {
-            "name": "Salată caldă de legume cu tofu și năut, cu salată de ceapă roșie cu lămâie și pătrunjel",
-            "quantity": "250 g",
-            "ingredients": "Vinete, dovlecei, roșii, ardei, ulei de măsline, pătrunjel, lămâie, ceapă roșie, tofu, năut.",
-            "allergens": [
-              6
-            ]
-          }
-        }
-      ],
-      "dessert": {
-        "name": "Mousse de ciocolată cu avocado",
-        "quantity": "120 g",
-        "ingredients": "Frișcă vegetală, ciocolată neagră, avocado, stevia, sirop de agave.",
-        "allergens": [],
-        "included": true
-      }
-    },
-    {
-      "key": "joi",
-      "label": "Joi",
-      "date": "26 nov",
-      "menus": [
-        {
-          "label": "Meniul zilei",
-          "price": 45,
-          "dishes": [
-            {
-              "name": "Supă cremă de dovleac copt",
-              "quantity": "300 ml",
-              "ingredients": "Dovleac, cartof, usturoi, morcov, țelină, ceapă, praz, ardei, smântână de gătit, ulei de măsline.",
-              "allergens": [
-                7,
-                9
-              ]
-            },
-            {
-              "name": "Pui cu sos cheddar",
-              "quantity": "250 g",
-              "ingredients": "Piept de pui, ceapă, usturoi, rozmarin, cheddar, mozzarella, cimbru, făină, cartof.",
-              "allergens": [
-                1,
-                7
-              ]
-            }
-          ]
-        }
-      ],
-      "dessert": {
-        "name": "Ruladă cu mere",
-        "quantity": "150 g",
-        "allergens": [
-          1,
-          3,
-          7
+          7,
+          8
         ],
         "included": true,
-        "ingredients": "Mere, făină, lapte, ou, pastă de vanilie, zahăr."
+        "note": "Alergenii biscuiților amaretti, inclusiv prezența glutenului și tipul de fructe cu coajă lemnoasă, trebuie confirmați pe etichetă."
       }
     },
     {
       "key": "vineri",
       "label": "Vineri",
-      "date": "27 nov",
-      "menus": [],
-      "pending": "Meniul de vineri este în pregătire. Revenim cu detaliile în curând."
+      "date": "4 dec",
+      "menus": [
+        {
+          "label": "Meniul zilei",
+          "price": 45,
+          "dishes": [
+            {
+              "name": "Supă cremă de legume",
+              "quantity": "300 ml",
+              "ingredients": "Cartof, usturoi, țelină, ceapă, dovlecei, praz, lapte, ardei, smântână de gătit vegetală, ulei de măsline.",
+              "allergens": [
+                7,
+                9
+              ],
+              "note": "Compoziția smântânii vegetale de gătit și eventualii alergeni suplimentari se verifică pe eticheta produsului."
+            },
+            {
+              "name": "Bol cu orez și pui",
+              "quantity": "250 g",
+              "ingredients": "Orez, avocado, morcov, sos de soia, susan, piept de pui.",
+              "allergens": [
+                6,
+                11
+              ],
+              "note": "Verificați eticheta sosului de soia pentru gluten și alți alergeni."
+            }
+          ],
+          "alternative": {
+            "name": "Pui și salată de ceapă roșie cu lămâie și pătrunjel",
+            "quantity": "250 g",
+            "ingredients": "Pui, ceapă roșie, lămâie, pătrunjel (menționate în denumire).",
+            "allergens": [],
+            "note": "Alternativă indicată în document; lista completă a ingredientelor și alergenii nu sunt precizate."
+          }
+        }
+      ]
     }
   ],
   "drinks": [
