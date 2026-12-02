@@ -1,4 +1,4 @@
-/* iana's bistro — 2–4 decembrie 2026 (v29).
+/* iana's bistro — 2–4 decembrie 2026 (v30).
    Alergenii ingredientelor compuse se confirmă pe etichetele furnizorilor. */
 window.IANA_MENU = {
   "title": "iana's bistro",
@@ -10,7 +10,7 @@ window.IANA_MENU = {
       "date": "2 dec",
       "menus": [
         {
-          "label": "Meniul zilei",
+          "label": "Meniul zilei – cu pui",
           "price": 45,
           "dishes": [
             {
@@ -32,6 +32,32 @@ window.IANA_MENU = {
               ]
             }
           ]
+        },
+        {
+          "label": "Meniul zilei – cu tofu",
+          "price": 40,
+          "dishes": [
+            {
+              "name": "Supă cremă de linte verde",
+              "quantity": "300 ml",
+              "ingredients": "Linte verde, ceapă, țelină, morcov, cartof, smântână vegetală de gătit, roșii, ardei, ulei de măsline.",
+              "allergens": [
+                9
+              ],
+              "note": "Compoziția smântânii vegetale de gătit și eventualii alergeni suplimentari se verifică pe eticheta produsului."
+            },
+            {
+              "name": "Orzo cu tofu și spanac",
+              "quantity": "250 g",
+              "ingredients": "Orzo, tofu, spanac, rozmarin (rețetă de confirmat).",
+              "allergens": [
+                1,
+                6
+              ],
+              "note": "Pentru varianta de post este necesar orzo fără ou. Confirmați compoziția pastelor și a tofu-ului; rețeta inițială pentru varianta cu pui conține ou."
+            }
+          ],
+          "fast": true
         }
       ],
       "dessert": {
@@ -40,7 +66,8 @@ window.IANA_MENU = {
         "ingredients": "Avocado, kaki, cacao, miere.",
         "allergens": [],
         "allergenStatus": "none",
-        "included": true
+        "included": true,
+        "note": "Conține miere; pentru un meniu strict vegan, verificați cu personalul dacă există o alternativă fără miere."
       }
     },
     {
