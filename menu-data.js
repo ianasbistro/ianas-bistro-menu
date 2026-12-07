@@ -1,120 +1,142 @@
-/* iana's bistro — 2–4 decembrie 2026 (v30).
-   Alergenii ingredientelor compuse se confirmă pe etichetele furnizorilor. */
+/* iana's bistro — 7–11 decembrie 2026 (v28).
+   Notă: documentul sursă este intitulat „07–11.11”; intervalul de publicare a fost
+   interpretat drept 7–11 decembrie 2026 din cererea „săptămâna aceasta”.
+   Vineri nu este inclusă în document. Confirmați alergenii ingredientelor compuse. */
 window.IANA_MENU = {
   "title": "iana's bistro",
-  "week": "2–4 decembrie 2026",
+  "week": "7–11 decembrie 2026",
   "days": [
     {
-      "key": "miercuri",
-      "label": "Miercuri",
-      "date": "2 dec",
-      "menus": [
-        {
-          "label": "Meniul zilei – cu pui",
-          "price": 45,
-          "dishes": [
-            {
-              "name": "Supă cremă de linte verde",
-              "quantity": "300 ml",
-              "ingredients": "Linte verde, ceapă, țelină, morcov, cartof, smântână vegetală de gătit, roșii, ardei, ulei de măsline.",
-              "allergens": [
-                9
-              ],
-              "note": "Compoziția smântânii vegetale de gătit și eventualii alergeni suplimentari se verifică pe eticheta produsului."
-            },
-            {
-              "name": "Orzo cu pui și spanac",
-              "quantity": "250 g",
-              "ingredients": "Făină, ou, sare, piept de pui, spanac, rozmarin.",
-              "allergens": [
-                1,
-                3
-              ]
-            }
-          ]
-        },
-        {
-          "label": "Meniul zilei – cu tofu",
-          "price": 40,
-          "dishes": [
-            {
-              "name": "Supă cremă de linte verde",
-              "quantity": "300 ml",
-              "ingredients": "Linte verde, ceapă, țelină, morcov, cartof, smântână vegetală de gătit, roșii, ardei, ulei de măsline.",
-              "allergens": [
-                9
-              ],
-              "note": "Compoziția smântânii vegetale de gătit și eventualii alergeni suplimentari se verifică pe eticheta produsului."
-            },
-            {
-              "name": "Orzo cu tofu și spanac",
-              "quantity": "250 g",
-              "ingredients": "Orzo, tofu, spanac, rozmarin (rețetă de confirmat).",
-              "allergens": [
-                1,
-                6
-              ],
-              "note": "Pentru varianta de post este necesar orzo fără ou. Confirmați compoziția pastelor și a tofu-ului; rețeta inițială pentru varianta cu pui conține ou."
-            }
-          ],
-          "fast": true
-        }
-      ],
-      "dessert": {
-        "name": "Budincă de avocado și kaki cu cacao",
-        "quantity": "120 g",
-        "ingredients": "Avocado, kaki, cacao, miere.",
-        "allergens": [],
-        "allergenStatus": "none",
-        "included": true,
-        "note": "Conține miere; pentru un meniu strict vegan, verificați cu personalul dacă există o alternativă fără miere."
-      }
-    },
-    {
-      "key": "joi",
-      "label": "Joi",
-      "date": "3 dec",
+      "key": "luni",
+      "label": "Luni",
+      "date": "7 dec",
       "menus": [
         {
           "label": "Meniul zilei",
           "price": 45,
           "dishes": [
             {
-              "name": "Ciorbă de legume",
+              "name": "Ciorbă rădăuțeană",
               "quantity": "300 ml",
-              "ingredients": "Cartof, usturoi, țelină, ceapă, dovlecei, praz, lapte, ardei, ulei de măsline.",
+              "ingredients": "Piept de pui, ceapă, țelină, morcov, cartof, smântână vegetală de gătit, ardei, ulei de măsline.",
               "allergens": [
-                7,
                 9
-              ]
+              ],
+              "check": "Verificați compoziția smântânii vegetale de gătit pentru alergeni suplimentari."
             },
             {
-              "name": "Pulpe de pui la cuptor cu legume și cartofi",
+              "name": "Mămăligă cu brânză și smântână, cu cârnat",
               "quantity": "250 g",
-              "ingredients": "Pulpe de pui, ardei, porumb, fasole verde, ulei de măsline, cartofi.",
-              "allergens": [],
-              "allergenStatus": "none"
+              "ingredients": "Mălai, telemea de vacă, smântână, cârnat de porc.",
+              "allergens": [
+                7
+              ],
+              "check": "Verificați compoziția cârnatului de porc pentru alergeni suplimentari."
             }
           ]
         }
       ],
       "dessert": {
-        "name": "iana’s Tiramisu",
-        "quantity": "150 g",
-        "ingredients": "Mascarpone, frișcă lichidă, gălbenuș de ou pasteurizat, zahăr, cacao, biscuiți amaretti, cafea decofeinizată.",
+        "name": "Cornulețe cu rahat",
+        "quantity": "120 g",
+        "ingredients": "Făină, lapte, zahăr, rahat turcesc, zahăr vanilat, zahăr pudră.",
         "allergens": [
-          3,
-          7,
-          8
+          1,
+          7
         ],
         "included": true,
-        "note": "Alergenii biscuiților amaretti, inclusiv prezența glutenului și tipul de fructe cu coajă lemnoasă, trebuie confirmați pe etichetă."
+        "check": "Verificați tipul de făină și compoziția rahatului turcesc."
       }
     },
     {
-      "key": "vineri",
-      "label": "Vineri",
-      "date": "4 dec",
+      "key": "marti",
+      "label": "Marți",
+      "date": "8 dec",
+      "menus": [
+        {
+          "label": "Meniul zilei",
+          "price": 45,
+          "dishes": [
+            {
+              "name": "Supă clară de vită cu tăiței",
+              "quantity": "300 ml",
+              "ingredients": "Cartof, usturoi, țelină, ceapă, dovlecei, praz, lapte, ardei, ulei de măsline, tăiței de grâu, pulpă de vită.",
+              "allergens": [
+                1,
+                7,
+                9
+              ],
+              "check": "Conține lapte conform listei transmise; verificați și compoziția tăițeilor pentru ouă."
+            },
+            {
+              "name": "Pui teriyaki cu orez",
+              "quantity": "250 g",
+              "ingredients": "Pulpe de pui, ardei, sos de soia, ghimbir, usturoi, miere, ulei de susan, susan, ulei de măsline, orez.",
+              "allergens": [
+                6,
+                11
+              ],
+              "check": "Verificați eticheta sosului de soia: poate conține grâu (gluten)."
+            }
+          ]
+        }
+      ],
+      "dessert": {
+        "name": "Pavlova",
+        "quantity": "150 g",
+        "ingredients": "Albuș de ou, zahăr, amidon, zeamă de lămâie, smântână pentru frișcă, mascarpone, lapte condensat, afine, căpșune, coacăze.",
+        "allergens": [
+          3,
+          7
+        ],
+        "included": true
+      }
+    },
+    {
+      "key": "miercuri",
+      "label": "Miercuri",
+      "date": "9 dec",
+      "menus": [
+        {
+          "label": "Meniul zilei",
+          "price": 45,
+          "dishes": [
+            {
+              "name": "Supă cremă de zucchini",
+              "quantity": "300 ml",
+              "ingredients": "Zucchini, cartof, usturoi, țelină, ceapă, dovlecei, praz, lapte, ardei, smântână vegetală de gătit, ulei de măsline.",
+              "allergens": [
+                7,
+                9
+              ],
+              "check": "Lista ingredientelor include lapte. Verificați și alergenii smântânii vegetale folosite."
+            },
+            {
+              "name": "Noodles cu legume",
+              "quantity": "250 g",
+              "ingredients": "Noodles din orez, morcov, sos de soia, susan, ardei, ghimbir, ulei de susan.",
+              "allergens": [
+                6,
+                11
+              ],
+              "check": "Verificați compoziția sosului de soia pentru posibilul conținut de grâu (gluten)."
+            }
+          ]
+        }
+      ],
+      "dessert": {
+        "name": "Jeleu de fructe",
+        "quantity": "150 g",
+        "ingredients": "Gelatină, ceai verde, semințe chia, kiwi, căpșune, afine, clementine.",
+        "allergens": [],
+        "included": true,
+        "note": "Conține gelatină; nu este etichetat ca desert vegetarian."
+      }
+    },
+    {
+      "key": "joi",
+      "label": "Joi",
+      "date": "10 dec",
       "menus": [
         {
           "label": "Meniul zilei",
@@ -123,33 +145,42 @@ window.IANA_MENU = {
             {
               "name": "Supă cremă de legume",
               "quantity": "300 ml",
-              "ingredients": "Cartof, usturoi, țelină, ceapă, dovlecei, praz, lapte, ardei, smântână de gătit vegetală, ulei de măsline.",
+              "ingredients": "Cartof, usturoi, țelină, ceapă, dovlecei, praz, lapte, ardei, smântână vegetală de gătit, ulei de măsline.",
               "allergens": [
                 7,
                 9
               ],
-              "note": "Compoziția smântânii vegetale de gătit și eventualii alergeni suplimentari se verifică pe eticheta produsului."
+              "check": "Conține lapte conform listei transmise; verificați compoziția smântânii vegetale."
             },
             {
-              "name": "Bol cu orez și pui",
+              "name": "Tocăniță de cartofi cu afumătură",
               "quantity": "250 g",
-              "ingredients": "Orez, avocado, morcov, sos de soia, susan, piept de pui.",
-              "allergens": [
-                6,
-                11
-              ],
-              "note": "Verificați eticheta sosului de soia pentru gluten și alți alergeni."
+              "ingredients": "Cartofi, ardei, ulei de măsline, kaiser afumat.",
+              "allergens": [],
+              "check": "Verificați eticheta kaiserului afumat pentru alergeni și ingrediente suplimentare."
             }
-          ],
-          "alternative": {
-            "name": "Pui și salată de ceapă roșie cu lămâie și pătrunjel",
-            "quantity": "250 g",
-            "ingredients": "Pui, ceapă roșie, lămâie, pătrunjel (menționate în denumire).",
-            "allergens": [],
-            "note": "Alternativă indicată în document; lista completă a ingredientelor și alergenii nu sunt precizate."
-          }
+          ]
         }
-      ]
+      ],
+      "dessert": {
+        "name": "Brioșă cu afine",
+        "quantity": "150 g",
+        "ingredients": "Smântână, lapte, ouă, făină, unt, afine, praf de copt, vanilie.",
+        "allergens": [
+          1,
+          3,
+          7
+        ],
+        "included": true,
+        "check": "Alergenul gluten presupune folosirea făinii de grâu; verificați sortimentul."
+      }
+    },
+    {
+      "key": "vineri",
+      "label": "Vineri",
+      "date": "11 dec",
+      "menus": [],
+      "pending": "Meniul de vineri nu este precizat în documentul primit. Va fi anunțat după confirmare."
     }
   ],
   "drinks": [
