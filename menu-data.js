@@ -1,7 +1,7 @@
-/* iana's bistro — 7–11 decembrie 2026 (v28).
+/* iana's bistro — 7–11 decembrie 2026 (v29).
    Notă: documentul sursă este intitulat „07–11.11”; intervalul de publicare a fost
    interpretat drept 7–11 decembrie 2026 din cererea „săptămâna aceasta”.
-   Vineri nu este inclusă în document. Confirmați alergenii ingredientelor compuse. */
+   Vineri nu este inclusă în document. Desertul de miercuri a fost actualizat conform confirmării din 9 decembrie. Confirmați alergenii ingredientelor compuse. */
 window.IANA_MENU = {
   "title": "iana's bistro",
   "week": "7–11 decembrie 2026",
@@ -125,12 +125,13 @@ window.IANA_MENU = {
         }
       ],
       "dessert": {
-        "name": "Jeleu de fructe",
-        "quantity": "150 g",
-        "ingredients": "Gelatină, ceai verde, semințe chia, kiwi, căpșune, afine, clementine.",
+        "name": "Salată de fructe cu frișcă vegetală (de post)",
+        "quantity": "",
+        "ingredients": "Căpșune, banane, kaki, mandarine, struguri, măr, frișcă vegetală.",
         "allergens": [],
         "included": true,
-        "note": "Conține gelatină; nu este etichetat ca desert vegetarian."
+        "note": "Desert de post. Pentru alergenii frișcii vegetale, consultați personalul.",
+        "check": "De confirmat gramajul și eticheta frișcii vegetale (poate conține derivate din lapte sau soia)."
       }
     },
     {
