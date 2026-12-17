@@ -1,4 +1,4 @@
-/* iana's bistro — 14–18 decembrie 2026 (v30).
+/* iana's bistro — 14–18 decembrie 2026 (v31).
    Sursă: Meniu saptamana 14-18.11.docx (titlul documentului spune .11,
    dar perioada de publicare este 14–18 decembrie 2026, săptămâna următoare).
    Desertul este inclus în fiecare zi, confirmat explicit de utilizator.
@@ -157,15 +157,14 @@ window.IANA_MENU = {
               "check": "Conține lapte conform listei transmise; verificați și compoziția smântânii vegetale."
             },
             {
-              "name": "Șnițel de pui cu piure de cartofi și salată de varză",
+              "name": "Șnițel de pui cu cartofi Crispers și salată de varză",
               "quantity": "250 g",
-              "ingredients": "Piept de pui, ou, făină, boia, cartofi, unt, lapte, varză albă.",
+              "ingredients": "Piept de pui, ou, făină, boia, cartofi Crispers, varză albă.",
               "allergens": [
                 1,
-                3,
-                7
+                3
               ],
-              "check": "Alergenul 1 presupune făină de grâu; verificați tipul de făină folosit."
+              "check": "Alergenul 1 presupune făină de grâu. Compoziția cartofilor Crispers și eventualii alergeni trebuie confirmați conform etichetei produsului utilizat."
             }
           ]
         }
