@@ -16,7 +16,13 @@
   const holiday = data.holiday;
   const closed = holiday && today>=holiday.start && today<=holiday.end;
   const banner = document.getElementById('holiday');
-  if (banner && holiday && today<=holiday.end) {
+  const menuPause = data.menuPause;
+  const paused = menuPause && today>=menuPause.start && today<=menuPause.end;
+  if (banner && paused) {
+    banner.innerHTML = `<strong>${esc(menuPause.bannerTitle)}</strong><span>${esc(menuPause.bannerMessage)}</span>`;
+    banner.hidden = false;
+    banner.classList.add('pause-banner');
+  } else if (banner && holiday && today<=holiday.end) {
     banner.innerHTML = `<strong>${esc(holiday.title)}</strong><span>${esc(holiday.message)}</span>`;
     banner.hidden = false;
     banner.classList.toggle('closed', !!closed);
@@ -49,6 +55,20 @@
     const hint = current < 0 && dated
       ? `<p class="days-note">${earlier ? 'Poți consulta meniurile din' : 'Alege o zi din perioada'} ${esc(data.week)}.</p>` : '';
     if (!day) return hint + selector;
+    if (day.unavailable && menuPause) {
+      return `${hint}${selector}
+        <section class="menu-card festive-card" aria-label="Anunț de Crăciun">
+          <div class="festive-inner">
+            <div class="festive-ornament" aria-hidden="true">❦</div>
+            <div class="pending-eyebrow">22–23 decembrie</div>
+            <h1>${esc(menuPause.title)}</h1>
+            <p class="festive-lead">${esc(menuPause.message)}</p>
+            <p>${esc(menuPause.thanks)}</p>
+            <p class="festive-return">${esc(menuPause.returnMessage)}</p>
+            <div class="festive-greeting">${esc(menuPause.greeting)}</div>
+          </div>
+        </section>`;
+    }
     const pending = !day.menus || day.menus.length === 0;
     return `${hint}${selector}
       <div class="section-head"><h1>${esc(day.label)}</h1><p>${esc(day.date)} · Meniul zilei</p></div>

@@ -1,4 +1,4 @@
-/* iana's bistro — 21–23 decembrie 2026 (v32) */
+/* iana's bistro — 21–23 decembrie 2026 (v33) */
 window.IANA_MENU = {
   "title": "iana's bistro",
   "week": "21–23 decembrie 2026",
@@ -55,124 +55,16 @@ window.IANA_MENU = {
       "label": "Marți",
       "date": "22 dec",
       "isoDate": "2026-12-22",
-      "menus": [
-        {
-          "label": "Meniul zilei",
-          "price": 45,
-          "dishes": [
-            {
-              "name": "Supă cremă de roșii coapte",
-              "quantity": "300 ml",
-              "ingredients": "Roșii, usturoi, ceapă, ardei, orez, ulei de măsline.",
-              "allergens": []
-            },
-            {
-              "name": "Sandwich-ul zilei cu prosciutto crudo",
-              "quantity": "250 g",
-              "ingredients": "Focaccia (făină albă de grâu, apă, drojdie proaspătă, ulei de măsline extravirgin, zahăr, sare, rozmarin), pesto (ulei de floarea-soarelui, caju, busuioc, brânză Grana Padano, lapte, ou, brânză Pecorino Romano, ulei de măsline, semințe de pin), mozzarella, roșii uscate (în ulei de măsline, cu oțet din vin alb, pătrunjel, chili și piper), prosciutto crudo.",
-              "allergens": [
-                1,
-                3,
-                7,
-                8
-              ],
-              "traces": "Pesto poate conține urme de alte nuci, alune sau soia.",
-              "note": "Pentru alergenii din prosciutto crudo, consultă personalul înainte de a comanda.",
-              "partial": true
-            }
-          ],
-          "alternative": {
-            "name": "Sandwich-ul zilei cu mortadella",
-            "quantity": "250 g",
-            "ingredients": "Focaccia (făină albă de grâu, apă, drojdie proaspătă, ulei de măsline extravirgin, zahăr, sare, rozmarin), pesto (ulei de floarea-soarelui, caju, busuioc, brânză Grana Padano, lapte, ou, brânză Pecorino Romano, ulei de măsline, semințe de pin), mozzarella, roșii uscate (în ulei de măsline, cu oțet din vin alb, pătrunjel, chili și piper), mortadella.",
-            "allergens": [
-              1,
-              3,
-              7,
-              8
-            ],
-            "traces": "Pesto poate conține urme de alte nuci, alune sau soia.",
-            "note": "Pentru alergenii din mortadella, consultă personalul înainte de a comanda.",
-            "partial": true
-          }
-        }
-      ],
-      "dessert": {
-        "name": "Cozonac (felie)",
-        "quantity": "120 g",
-        "ingredients": "Făină, lapte, zahăr, ou, rahat turcesc, cacao, nucă, smântână, vanilie, portocală, lămâie, stafide.",
-        "allergens": [
-          1,
-          3,
-          7,
-          8
-        ],
-        "included": true,
-        "check": "Alergenul 1 presupune făină de grâu; verificați tipul de făină și compoziția ingredientelor procesate."
-      }
+      "menus": [],
+      "unavailable": true
     },
     {
       "key": "miercuri",
       "label": "Miercuri",
       "date": "23 dec",
       "isoDate": "2026-12-23",
-      "menus": [
-        {
-          "label": "Meniul zilei",
-          "price": 45,
-          "dishes": [
-            {
-              "name": "Supă cremă de zucchini",
-              "quantity": "300 ml",
-              "ingredients": "Zucchini, usturoi, ceapă, țelină, morcov, cartof, ardei, ulei de măsline, smântână vegetală de gătit (ulei de floarea-soarelui, amidon, gumă din semințe de carruba, metilceluloză, emulgator E435).",
-              "allergens": [
-                9
-              ]
-            },
-            {
-              "name": "Bol vegetarian cu orez și tofu",
-              "quantity": "250 g",
-              "ingredients": "Orez, morcov, sos de soia (apă, soia, grâu, sare), porumb, ciuperci, tofu.",
-              "allergens": [
-                1,
-                6
-              ]
-            }
-          ],
-          "alternative": {
-            "name": "Bol cu orez și pui",
-            "quantity": "250 g",
-            "ingredients": "Orez, morcov, sos de soia (apă, soia, grâu, sare), porumb, ciuperci, piept de pui.",
-            "allergens": [
-              1,
-              6
-            ]
-          }
-        }
-      ],
-      "dessert": {
-        "name": "Negresă de post",
-        "quantity": "150 g",
-        "ingredients": "Făină, măr, zahăr, ulei de floarea-soarelui, apă minerală, dulceață de fructe de pădure, cacao.",
-        "allergens": [
-          1
-        ],
-        "included": true,
-        "check": "Alergenul 1 presupune făină din grâu; verificați sortimentul și etichetele produselor compuse."
-      },
-      "dessertAlternative": {
-        "name": "Cozonac (felie)",
-        "quantity": "120 g",
-        "ingredients": "Făină, lapte, zahăr, ou, rahat turcesc, cacao, nucă, smântână, vanilie, portocală, lămâie, stafide.",
-        "allergens": [
-          1,
-          3,
-          7,
-          8
-        ],
-        "included": true,
-        "check": "Alergenul 1 presupune făină de grâu; verificați tipul de făină și compoziția ingredientelor procesate."
-      }
+      "menus": [],
+      "unavailable": true
     }
   ],
   "drinks": [
@@ -299,5 +191,16 @@ window.IANA_MENU = {
     "Dioxid de sulf și sulfiți",
     "Lupin",
     "Moluște"
-  ]
+  ],
+  "menuPause": {
+    "start": "2026-12-22",
+    "end": "2026-12-23",
+    "bannerTitle": "22–23 decembrie · Meniul zilei indisponibil",
+    "bannerMessage": "Vă așteptăm din nou din 28 decembrie!",
+    "title": "Un mic anunț de Crăciun",
+    "message": "Ne cerem scuze! Din cauza volumului mare de comenzi pentru cozonaci și patiserie, în zilele de 22 și 23 decembrie nu vom pregăti meniul zilei.",
+    "thanks": "Vă mulțumim pentru înțelegere și pentru că ne-ați ales să facem parte din sărbătorile voastre!",
+    "returnMessage": "Vă așteptăm cu drag începând cu 28 decembrie!",
+    "greeting": "Crăciun fericit!"
+  }
 };
